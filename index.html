@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Maquetado Responsive</title>
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="relative min-h-screen">
+
+  <!-- Imagen de fondo -->
+  <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('img/fondo.png');"></div>
+
+  <!-- Degradado encima -->
+  <div class="absolute inset-0 bg-gradient-to-r from-blue-900 via-purple-800 to-indigo-900 opacity-70"></div>
+
+  <!-- Contenido principal -->
+  <div class="relative z-10 w-full px-4 sm:px-8 md:px-16 lg:px-24 xl:px-[300px] box-border">
+
+    <!-- Header -->
+    <div class="flex items-center justify-between p-4">
+      <h1 class="text-2xl font-bold text-white">Logotipo</h1>
+      <div class="flex gap-2">
+        <div class="h-12 w-12 rounded-full flex items-center justify-center font-bold text-white bg-blue-600">X</div>
+        <div class="h-12 w-12 rounded-full flex items-center justify-center font-bold text-white bg-green-600">X</div>
+        <div class="h-12 w-12 rounded-full flex items-center justify-center font-bold text-white bg-red-600">X</div>
+      </div>
+    </div>
+
+    <!-- Botones -->
+<div class="text-center p-4">
+  <div class="flex justify-between items-center p-8 gap-6">
+    <a href="#" class="inline-block w-36 md:w-44 h-14 md:h-16 leading-[56px] md:leading-[60px] text-white text-center font-bold text-base md:text-lg rounded-xl shadow-md bg-gradient-to-b from-purple-600 to-purple-800 hover:bg-white/20">Boton 1</a>
+    <a href="#" class="inline-block w-36 md:w-44 h-14 md:h-16 leading-[56px] md:leading-[60px] text-white text-center font-bold text-base md:text-lg rounded-xl shadow-md bg-gradient-to-b from-purple-600 to-purple-800 hover:bg-white/20">Boton 2</a>
+    <a href="#" class="inline-block w-36 md:w-44 h-14 md:h-16 leading-[56px] md:leading-[60px] text-white text-center font-bold text-base md:text-lg rounded-xl shadow-md bg-gradient-to-b from-purple-600 to-purple-800 hover:bg-white/20">Boton 3</a>
+    <a href="#" class="inline-block w-36 md:w-44 h-14 md:h-16 leading-[56px] md:leading-[60px] text-white text-center font-bold text-base md:text-lg rounded-xl shadow-md bg-gradient-to-b from-purple-600 to-purple-800 hover:bg-white/20">Boton 4</a>
+    <a href="#" class="inline-block w-36 md:w-44 h-14 md:h-16 leading-[56px] md:leading-[60px] text-white text-center font-bold text-base md:text-lg rounded-xl shadow-md bg-gradient-to-b from-purple-600 to-purple-800 hover:bg-white/20">Boton 5</a>
+  </div>
+</div>
+
+
+    <!-- Servicios -->
+    <section class="flex flex-col md:flex-row md:justify-around items-center md:items-start mt-8 gap-6">
+      <section class="w-[280px] md:w-[300px] text-center bg-white p-6 rounded-xl shadow-lg">
+        <section class="h-24 w-24 rounded-full flex items-center justify-center mx-auto mb-4 bg-red-600">
+          <img src="img/raiolaser.png" class="w-full h-full object-cover rounded-full">
+        </section>
+        <h1 class="text-blue-600 font-bold">Raio Laser</h1>
+        <p class="text-gray-600">Volo sobre mi y volo un auto con su rayo laser.</p>
+      </section>
+
+      <section class="w-[280px] md:w-[300px] text-center bg-white p-6 rounded-xl shadow-lg">
+        <section class="h-24 w-24 rounded-full flex items-center justify-center mx-auto mb-4 bg-blue-600">
+          <img src="img/ola.png" class="w-full h-full object-cover rounded-full">
+        </section>
+        <h1 class="text-blue-600 font-bold">Oleaje</h1>
+        <p class="text-gray-600">Fondo aplastante terror marino donde todo puede pasar.</p>
+      </section>
+
+      <section class="w-[280px] md:w-[300px] text-center bg-white p-6 rounded-xl shadow-lg">
+        <section class="h-24 w-24 rounded-full flex items-center justify-center mx-auto mb-4 bg-green-600">
+          <img src="img/volcano.png" class="w-full h-full object-cover rounded-full">
+        </section>
+        <h1 class="text-blue-600 font-bold">Volcano</h1>
+        <p class="text-gray-600">Desastre que viene con enorme advertencia.</p>
+      </section>
+    </section>
+
+    <!-- Layout con Links -->
+    <div class="flex flex-col lg:flex-row items-start gap-10 p-6 text-justify">
+      <!-- Links -->
+      <div class="flex flex-col gap-3 w-full lg:w-[200px]">
+        <a href="#" class="relative block font-bold text-white p-2 pl-8 rounded-lg bg-white/10 hover:bg-white/20 before:content-['•'] before:absolute before:left-2 before:text-yellow-400 before:text-xl">Link 1</a>
+        <a href="#" class="relative block font-bold text-white p-2 pl-8 rounded-lg bg-white/10 hover:bg-white/20 before:content-['•'] before:absolute before:left-2 before:text-yellow-400 before:text-xl">Link 2</a>
+        <a href="#" class="relative block font-bold text-white p-2 pl-8 rounded-lg bg-white/10 hover:bg-white/20 before:content-['•'] before:absolute before:left-2 before:text-yellow-400 before:text-xl">Link 3</a>
+        <a href="#" class="relative block font-bold text-white p-2 pl-8 rounded-lg bg-white/10 hover:bg-white/20 before:content-['•'] before:absolute before:left-2 before:text-yellow-400 before:text-xl">Link 4</a>
+      </div>
+
+      <!-- Centro -->
+      <div class="flex flex-col gap-0 items-start w-full lg:w-auto">
+        <h1 class="text-xl font-bold text-white">Lorem ipsum</h1>
+        <div class="flex flex-col md:flex-row gap-5 items-start">
+          <img src="img/nubes.png" class="w-full md:w-[350px] h-auto">
+          <p class="max-w-[400px] text-left text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+        </div>
+      </div>
+
+      <!-- Ingreso -->
+      <div class="flex flex-col gap-4 w-full md:w-[300px]">
+        <h1 class="text-white bg-blue-700/90 p-2 flex items-center gap-2 rounded-lg text-xl">Ingreso</h1>
+        <div class="flex items-center gap-2 border border-gray-300 rounded-md p-2 bg-white">
+          <input type="text" placeholder="Usuario" class="flex-1 border-none outline-none text-sm">
+          <i class="fa-solid fa-user text-gray-400 text-lg"></i>
+        </div>
+        <div class="flex items-center gap-2 border border-gray-300 rounded-md p-2 bg-white">
+          <input type="password" placeholder="Contraseña" class="flex-1 border-none outline-none text-sm">
+          <i class="fa-solid fa-key text-gray-400 text-lg"></i>
+        </div>
+        <button class="p-2 bg-purple-700 text-white rounded-md font-bold hover:bg-blue-800">Enviar</button>
+      </div>
+    </div>
+
+    <!-- Texto -->
+    <div class="mt-5 max-w-[700px] mx-auto lg:ml-[260px] text-left text-white">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+    </div>
+
+           <!-- Footer -->
+    <div class="flex items-center justify-center gap-2 mt-10 p-2 
+                bg-gradient-to-r from-purple-700 to-purple-900
+                sm:from-purple-600 sm:to-indigo-700
+                md:from-purple-500 md:to-blue-700
+                lg:from-purple-600 lg:to-blue-900
+                xl:from-purple-700 xl:to-indigo-900
+                border-t border-black max-w-[900px] mx-auto rounded-lg">
+      <i class="fa-brands fa-creative-commons-zero text-white text-xl"></i>
+      <p class="text-white text-sm m-0">Todos los derechos reservados.</p>
+    </div>
+
+  </div> <!-- cierre del contenedor principal -->
+</body>
+</html>
